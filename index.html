@@ -16,7 +16,28 @@
       href="https://fonts.googleapis.com/css2?family=Bangers&family=Inter:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
-  </head>
+  
+<!-- NEMO: search, social and privacy-aware visitor analytics -->
+<meta property="og:title" content="ARComic — Comics that come alive">
+<meta property="og:description" content="ARComic — bring your comic books to life with augmented reality. Link a video to any page and watch it animate through your camera.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ARComic">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="ARComic — Comics that come alive">
+<meta name="twitter:description" content="ARComic — bring your comic books to life with augmented reality. Link a video to any page and watch it animate through your camera.">
+<script>
+/* Anonymous page analytics; honour browser privacy preferences. */
+(function () {
+  if (navigator.globalPrivacyControl || navigator.doNotTrack === '1') return;
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  window.va('beforeSend', function(event) {
+    try { var u = new URL(event.url); return Object.assign({}, event, {url: u.origin + u.pathname}); }
+    catch (_) { return null; }
+  });
+  var s = document.createElement('script'); s.defer = true; s.src = '/_vercel/insights/script.js'; document.head.appendChild(s);
+})();
+</script>
+</head>
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
